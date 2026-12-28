@@ -1,54 +1,191 @@
-<!DOCTYPE html><html lang="hi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Aman Medical Hall — Harola, Sector 4, Noida | Medical Store</title>
+<!DOCTYPE html>
+<html lang="hi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aman Medical Hall — Harola, Sector 4, Noida | Pharmacy & Medical Store</title>
+<meta name="description" content="Aman Medical Hall, C-101 Harola Sabzi Mandi, Sector 4, Noida. Prescription WhatsApp par bhejein, dawa ki jaankari lein. Call/WhatsApp +91 98999 09460">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Hind:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
-body{background:#f4faf6;color:#17301f;line-height:1.6}
-.banner{background:#0b6b3a;color:#fff;text-align:center;padding:8px;font-size:14px;font-weight:600}
-header{background:#fff;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 2px 10px rgba(0,0,0,.06);position:sticky;top:0;z-index:10}
-.logo{font-size:22px;font-weight:800;color:#0b6b3a} .logo span{color:#e8a020}
-.btns a{display:inline-block;padding:10px 18px;border-radius:30px;text-decoration:none;font-weight:700;margin-left:8px}
-.call{background:#0b6b3a;color:#fff} .wa{background:#25d366;color:#fff}
-.hero{background:linear-gradient(135deg,#0b6b3a,#12a150);color:#fff;padding:60px 5%;text-align:center}
-.hero h1{font-size:clamp(28px,5vw,44px);margin-bottom:10px} .hero p{font-size:18px;opacity:.95}
-section{padding:45px 5%;max-width:1100px;margin:auto} h2{color:#0b6b3a;font-size:28px;margin-bottom:18px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.card{background:#fff;border-radius:14px;padding:24px;box-shadow:0 3px 14px rgba(0,0,0,.06)}
-.card h3{color:#0b6b3a;margin-bottom:8px}
-.comp{background:#fff;border:2px solid #0b6b3a;border-radius:14px;padding:26px}
-.comp table{width:100%;border-collapse:collapse} .comp td{padding:10px;border-bottom:1px solid #e2efe6}
-.comp td:first-child{font-weight:700;width:40%}
-.tag{display:inline-block;background:#e6f4ec;color:#0b6b3a;padding:5px 12px;border-radius:20px;margin:4px;font-size:14px}
-footer{background:#0b3d22;color:#cfe8d8;text-align:center;padding:26px 5%;font-size:14px}
-.float{position:fixed;bottom:18px;right:18px;background:#25d366;color:#fff;padding:14px 20px;border-radius:30px;text-decoration:none;font-weight:800;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+:root{--violet:#5b21b6;--indigo:#312e81;--cyan:#06b6d4;--ink:#1e1b3a;--mut:#5c5880;--bg:#f5f3ff;--card:#fff;--wa:#22c55e}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans','Hind',sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;padding-bottom:0}
+a{text-decoration:none;color:inherit}img{max-width:100%;display:block}
+.banner{background:linear-gradient(90deg,var(--indigo),var(--violet),#0e7490);color:#fff;text-align:center;padding:9px 14px;font-size:13.5px;font-weight:700;letter-spacing:.02em}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);box-shadow:0 4px 24px rgba(49,46,129,.10)}
+.hwrap{max-width:1180px;margin:auto;padding:13px 20px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:11px}.logo-mark{width:44px;height:44px;border-radius:13px;background:linear-gradient(135deg,var(--violet),var(--cyan));display:grid;place-items:center;color:#fff;box-shadow:0 8px 20px rgba(91,33,182,.35)}
+.logo b{font-size:20px;letter-spacing:-.02em}.logo small{display:block;color:var(--mut);font-weight:600;font-size:12px}
+nav{display:flex;gap:20px;font-weight:700;font-size:14.5px;color:var(--mut)}nav a:hover{color:var(--violet)}
+.hbtns{display:flex;gap:9px}.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 19px;border-radius:999px;font-weight:800;font-size:14.5px;transition:.25s;border:2px solid transparent}
+.btn-call{background:#fff;border-color:var(--violet);color:var(--violet)}.btn-call:hover{background:var(--violet);color:#fff}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 8px 20px rgba(34,197,94,.35)}.btn-wa:hover{transform:translateY(-2px)}
+.btn-hero{background:#fff;color:var(--indigo)}.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff}
+.hero{position:relative;overflow:hidden;background:linear-gradient(118deg,#1e1b4b 0%,var(--violet) 52%,#0891b2 115%);color:#fff}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(520px 320px at 88% 8%,rgba(103,232,249,.45),transparent 65%),radial-gradient(420px 300px at 4% 95%,rgba(167,139,250,.5),transparent 65%)}
+.hero::after{content:"";position:absolute;right:-130px;top:-40px;width:52%;height:130%;background:rgba(255,255,255,.07);transform:skewX(-14deg)}
+.hgrid{position:relative;z-index:2;max-width:1180px;margin:auto;padding:64px 20px 70px;display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-size:13px;font-weight:700}
+.hero h1{font-size:clamp(36px,5.4vw,58px);line-height:1.08;letter-spacing:-.025em;margin:18px 0 14px}
+.hero h1 em{font-style:normal;color:#67e8f9}
+.hero p.lead{font-size:18px;color:#e0e7ff;max-width:540px}
+.search{margin:28px 0 20px;background:#fff;border-radius:999px;padding:6px;display:flex;gap:6px;box-shadow:0 18px 40px rgba(30,27,75,.35);max-width:560px}
+.search input{flex:1;border:0;outline:0;padding:12px 18px;font:inherit;font-size:15.5px;border-radius:999px;min-width:0;color:var(--ink)}
+.search button{border:0;cursor:pointer;background:linear-gradient(90deg,var(--violet),#0891b2);color:#fff;font:inherit;font-weight:800;padding:12px 24px;border-radius:999px}
+.hcta{display:flex;gap:11px;flex-wrap:wrap}
+.hero-img{position:relative}.hero-img img{width:100%;height:430px;object-fit:cover;border-radius:26px;box-shadow:0 30px 60px rgba(0,0,0,.35);border:4px solid rgba(255,255,255,.25)}
+.cap{font-size:11.5px;color:#c7d2fe;margin-top:8px;text-align:right}
+.float-card{position:absolute;left:-18px;bottom:34px;background:#fff;color:var(--ink);border-radius:16px;padding:14px 18px;box-shadow:0 18px 40px rgba(0,0,0,.28);display:flex;gap:11px;align-items:center;animation:bob 4s ease-in-out infinite}
+.float-card b{font-size:14.5px}.float-card small{color:var(--mut);font-weight:600}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.trust{max-width:1180px;margin:-34px auto 0;padding:0 20px;position:relative;z-index:5}
+.trust-in{background:#fff;border-radius:20px;box-shadow:0 18px 44px rgba(49,46,129,.14);display:grid;grid-template-columns:repeat(4,1fr);padding:22px 10px}
+.trust div{text-align:center;padding:4px 12px}.trust div+div{border-left:1px solid #ede9fe}
+.trust b{display:block;font-size:16px;color:var(--violet)}.trust span{font-size:13px;color:var(--mut);font-weight:600}
+section{max-width:1180px;margin:auto;padding:66px 20px 8px}
+.kicker{color:#0891b2;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:12.5px}
+h2{font-size:clamp(27px,3.6vw,38px);letter-spacing:-.02em;margin:6px 0 10px}
+.sub{color:var(--mut);max-width:640px;margin-bottom:30px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.tile{background:var(--card);border:1px solid #ede9fe;border-radius:20px;padding:24px 18px;text-align:center;transition:.3s;cursor:pointer}
+.tile:hover{transform:translateY(-6px);box-shadow:0 20px 38px rgba(91,33,182,.16);border-color:#c4b5fd}
+.tile .ic{width:60px;height:60px;margin:0 auto 13px;border-radius:18px;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,var(--violet),var(--cyan))}
+.tile:nth-child(2n) .ic{background:linear-gradient(135deg,#0891b2,#22d3ee)}
+.tile:nth-child(3n) .ic{background:linear-gradient(135deg,#7c3aed,#db2777)}
+.tile b{display:block;font-size:15.5px}.tile span{font-size:13px;color:var(--mut);font-weight:600}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.scard{background:#fff;border-radius:22px;padding:26px 22px;border-top:5px solid var(--cyan);box-shadow:0 10px 30px rgba(49,46,129,.08);transition:.3s}
+.scard:hover{transform:translateY(-5px)}.scard h3{font-size:17px;margin:13px 0 7px}.scard p{color:var(--mut);font-size:14.5px}
+.scard .ic{width:52px;height:52px;border-radius:15px;background:#ede9fe;color:var(--violet);display:grid;place-items:center}
+.scard a{display:inline-block;margin-top:14px;font-weight:800;color:#0891b2;font-size:14px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{background:linear-gradient(150deg,var(--indigo),var(--violet));color:#fff;border-radius:22px;padding:28px 24px;position:relative;overflow:hidden}
+.step i{position:absolute;right:12px;top:-14px;font-size:92px;font-weight:800;color:rgba(255,255,255,.13);font-style:normal}
+.step h3{margin-bottom:8px;font-size:18px}.step p{color:#ddd6fe;font-size:14.5px}
+.fsda{background:#fff;border:2px solid #ddd6fe;border-radius:24px;padding:30px;box-shadow:0 14px 36px rgba(49,46,129,.09)}
+.fsda table{width:100%;border-collapse:collapse;margin:14px 0}
+.fsda td{padding:12px 8px;border-bottom:1px solid #ede9fe;font-size:15px}.fsda td:first-child{font-weight:800;width:38%;color:var(--violet)}
+.ph{background:#f5f3ff;border:1.5px dashed #a78bfa;border-radius:9px;padding:3px 10px;color:#6d28d9;font-weight:700;font-size:13.5px}
+.tag{display:inline-block;background:#ecfeff;color:#155e75;border:1px solid #a5f3fc;padding:6px 13px;border-radius:999px;margin:4px 3px;font-size:13.5px;font-weight:700}
+.qr{display:flex;gap:16px;align-items:center;background:#f5f3ff;border-radius:16px;padding:18px;margin-top:18px;flex-wrap:wrap}
+.qrbox{width:84px;height:84px;border:3px dashed #a78bfa;border-radius:12px;display:grid;place-items:center;font-weight:800;color:var(--violet);background:#fff;font-size:13px;text-align:center}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-bottom:70px}
+.icard{background:#fff;border-radius:20px;padding:26px;box-shadow:0 10px 28px rgba(49,46,129,.08)}
+.icard h3{color:var(--violet);margin-bottom:9px}.icard p{color:var(--mut);font-size:15px}
+.icard a.link{color:#0891b2;font-weight:800}
+footer{background:#171233;color:#c7d2fe;padding:44px 20px 96px;text-align:center}
+footer b{color:#fff;font-size:18px}footer .demo{margin-top:14px;color:#a5b4fc;font-weight:700}
+.float-wa{position:fixed;right:20px;bottom:24px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 32px rgba(34,197,94,.5);animation:bob 3.5s ease-in-out infinite}
+.mobilebar{display:none}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){nav{display:none}.hgrid{grid-template-columns:1fr;padding-top:44px}.hero-img img{height:300px}.tiles,.grid4{grid-template-columns:repeat(2,1fr)}.steps,.info{grid-template-columns:1fr}.trust-in{grid-template-columns:repeat(2,1fr);gap:16px}.trust div+div{border:0}
+.mobilebar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:70;box-shadow:0 -6px 24px rgba(0,0,0,.18)}
+.mobilebar a{padding:16px;text-align:center;font-weight:800;color:#fff}.mobilebar .mc{background:var(--violet)}.mobilebar .mw{background:var(--wa)}
+.float-wa{bottom:86px}footer{padding-bottom:120px}.float-card{left:10px}}
 </style></head><body>
 <div class="banner">Demo website by AlgorithmBox — for approval</div>
-<header><div class="logo">✚ Aman Medical Hall</div><div class="btns"><a class="call" href="tel:+919899909460">📞 Call Karo</a><a class="wa" href="https://wa.me/919899909460" target="_blank">WhatsApp</a></div></header>
-<div class="hero"><h1>Aman Medical Hall</h1><p>Harola, Sector 4, Noida</p><p>Aapki sehat, hamari zimmedari — sahi dawa, sahi salah.</p></div>
-<section><h2>Hamare Baare Mein</h2><p>Aman Medical Hall, Harola, Sector 4, Noida mein sthit aapka apna medical store hai. Yahan aapko roz-marra ki dawaaiyan, doctor ke prescription ki medicines aur sehat se judi zaroori cheezein milti hain. Koi bhi dawa chahiye ho, call ya WhatsApp par poochh sakte hain.</p></section>
-<section><h2>Hamari Services</h2><div class="grid">
-<div class="card"><h3>💊 Sabhi Dawaaiyan</h3><p>Prescription aur general medicines uplabdh. Dawa ki uplabdhta ke liye WhatsApp par photo bhejkar poochhein.</p></div>
-<div class="card"><h3>🛵 Home Delivery Enquiry</h3><p>Ghar baithe dawa mangwane ke liye call ya WhatsApp par sampark karein.</p></div>
-<div class="card"><h3>🩺 BP / Sugar Check Enquiry</h3><p>BP aur sugar check ki suvidha ke baare mein dukaan par ya phone par jaankari lein.</p></div>
-<div class="card"><h3>🧴 Daily Care Products</h3><p>Personal care, baby care aur first-aid se judi cheezein bhi milti hain.</p></div>
+<header><div class="hwrap">
+<a class="logo" href="#"><span class="logo-mark"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M12 4v16M4 12h16"/></svg></span><span><b>Aman Medical Hall</b><small>Harola, Sector 4, Noida</small></span></a>
+<nav><a href="#categories">Categories</a><a href="#services">Services</a><a href="#order">Kaise Order Karein</a><a href="#visit">Pata &amp; Samay</a></nav>
+<div class="hbtns"><a class="btn btn-call" href="tel:+919899909460">Call Karo</a><a class="btn btn-wa" href="https://wa.me/919899909460?text=Namaste%20Aman%20Medical%20Hall%2C%20mujhe%20dawa%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">WhatsApp</a></div>
+</div></header>
+
+<div class="hero"><div class="hgrid">
+<div>
+<span class="eyebrow">Sector 4, Noida ki apni pharmacy</span>
+<h1>Sahi dawa,<br>sahi salah — <em>ghar ke paas.</em></h1>
+<p class="lead">Prescription WhatsApp par bhejein, dawa ki uplabdhta turant poochhein. Roz-marra ki medicines, baby care, vitamins aur first-aid — sab ek hi jagah.</p>
+<form class="search" id="searchForm"><input id="searchInput" type="text" placeholder="Dawa ka naam likhein… jaise Paracetamol" aria-label="Dawa search karein"><button type="submit">Poochhein</button></form>
+<div class="hcta"><a class="btn btn-hero" href="https://wa.me/919899909460?text=Namaste%2C%20main%20apna%20prescription%20bhej%20raha%2Frahi%20hoon.%20Kripya%20dawa%20ki%20uplabdhta%20batayein." target="_blank" rel="noopener">Prescription Bhejein</a><a class="btn btn-ghost" href="tel:+919899909460">+91 98999 09460</a></div>
+</div>
+<div class="hero-img">
+<img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=1000&q=80" alt="Pharmacy counter par pharmacist — representative image">
+<div class="float-card"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#5b21b6" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg><span><b>Subah 9 — Raat 10</b><br><small>Harola Sabzi Mandi, Sector 4</small></span></div>
+<p class="cap">Representative image</p>
+</div>
+</div></div>
+
+<div class="trust"><div class="trust-in">
+<div><b>Genuine Medicines</b><span>Sealed, sahi dawa</span></div>
+<div><b>WhatsApp Order</b><span>Prescription photo bhejein</span></div>
+<div><b>Customers ka Bharosa</b><span>Sector 4 ke parivaaron ka saath</span></div>
+<div><b>9 AM — 10 PM</b><span>Lambi khuli timing</span></div>
+</div></div>
+
+<section id="categories" class="reveal">
+<p class="kicker">Shop by Category</p><h2>Har zaroorat ki dawa, ek jagah</h2>
+<p class="sub">Category chunein aur WhatsApp par seedha poochhein — dawa uplabdh hai ya nahi, turant pata chalega.</p>
+<div class="tiles" id="tiles"></div>
+</section>
+
+<section id="services" class="reveal">
+<p class="kicker">Hamari Services</p><h2>Seva, jo aapke kaam aaye</h2>
+<p class="sub">Dukaan aana mushkil ho to phone hi kaafi hai — call ya WhatsApp par baat karein.</p>
+<div class="grid4">
+<div class="scard"><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span><h3>WhatsApp Prescription Order</h3><p>Doctor ke prescription ki photo bhejein, dawa ki uplabdhta aur jaankari WhatsApp par milegi.</p><a href="https://wa.me/919899909460?text=Namaste%2C%20prescription%20bhej%20raha%2Frahi%20hoon." target="_blank" rel="noopener">Prescription bhejein →</a></div>
+<div class="scard"><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7z"/><circle cx="7" cy="19" r="1.8"/><circle cx="17" cy="19" r="1.8"/></svg></span><h3>Home Delivery Enquiry</h3><p>Ghar baithe dawa mangwane ke liye call/WhatsApp par delivery ki jaankari lein.</p><a href="https://wa.me/919899909460?text=Namaste%2C%20home%20delivery%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">Delivery poochhein →</a></div>
+<div class="scard"><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12h4l2.5-6 4 12L16 12h5"/></svg></span><h3>BP / Sugar Check Enquiry</h3><p>BP aur sugar check ki suvidha ke baare mein dukaan ya phone par jaankari lein.</p><a href="tel:+919899909460">Call karke poochhein →</a></div>
+<div class="scard"><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 8a6 6 0 10-12 0c0 7-3 8-3 8h18s-3-1-3-8M10 21a2 2 0 004 0"/></svg></span><h3>Monthly Medicine Reminder</h3><p>Roz ki dawa khatm hone se pehle yaad dilane ke liye WhatsApp par naam likhwayein.</p><a href="https://wa.me/919899909460?text=Namaste%2C%20monthly%20medicine%20reminder%20ke%20liye%20mera%20naam%20likh%20lein." target="_blank" rel="noopener">Reminder set karein →</a></div>
 </div></section>
-<section><h2>UP FSDA Compliance Jaankari</h2><div class="comp">
-<p style="margin-bottom:14px">Uttar Pradesh FSDA ke nirdesh ke anusaar hamari jaankari:</p>
+
+<section id="order" class="reveal">
+<p class="kicker">How to Order</p><h2>3 aasaan steps mein order</h2><p class="sub">Bina line, bina intezaar — phone se hi kaam ho jayega.</p>
+<div class="steps">
+<div class="step"><i>1</i><h3>Prescription Bhejein</h3><p>WhatsApp par prescription ki saaf photo ya dawa ka naam bhejein.</p></div>
+<div class="step"><i>2</i><h3>Confirm Karein</h3><p>Dukaan se uplabdhta ki pushti milegi. Koi sawaal ho to call par baat karein.</p></div>
+<div class="step"><i>3</i><h3>Dawa Lein</h3><p>Dukaan se lein ya home delivery ki jaankari lekar ghar mangwayein.</p></div>
+</div></section>
+
+<section class="reveal">
+<p class="kicker">UP FSDA Jaankari</p><h2>Licence &amp; Stock — pardarshi jaankari</h2>
+<p class="sub">Uttar Pradesh FSDA ke nirdesh ke anusaar dukaan ki licence, pharmacist aur stock jaankari yahan di jayegi.</p>
+<div class="fsda">
 <table>
-<tr><td>Drug Licence No.</td><td>[yahan licence number aayega]</td></tr>
-<tr><td>Licence Holder</td><td>[licence holder ka naam]</td></tr>
-<tr><td>Registered Pharmacist</td><td>[naam + registration number]</td></tr>
-<tr><td>Dukaan ka Pata</td><td>Harola, Sector 4, Noida</td></tr>
-<tr><td>Sampark</td><td>+919899909460</td></tr>
+<tr><td>Drug Licence No.</td><td><span class="ph">Yahan licence number aayega</span></td></tr>
+<tr><td>Licence Holder</td><td><span class="ph">Licence holder ka naam</span></td></tr>
+<tr><td>Registered Pharmacist</td><td><span class="ph">Naam + registration number</span></td></tr>
+<tr><td>Dukaan ka Pata</td><td>C-101, Harola Sabzi Mandi, Sector-4, Vyapar Marg, Noida — 201301</td></tr>
+<tr><td>Sampark</td><td><a href="tel:+919899909460" style="font-weight:800;color:#0891b2">+91 98999 09460</a></td></tr>
 </table>
-<p style="margin-top:16px"><strong>Medicine Stock List</strong> — har hafte update ki jaati hai. Kuch pramukh categories:</p>
-<div><span class="tag">Fever &amp; Pain</span><span class="tag">Diabetes Care</span><span class="tag">BP / Heart Care</span><span class="tag">Antibiotics (Prescription)</span><span class="tag">Vitamins &amp; Supplements</span><span class="tag">Baby Care</span><span class="tag">First Aid</span></div>
-<p style="margin-top:10px;font-size:14px;color:#555">Kisi khaas dawa ke stock ke liye WhatsApp par poochhein. Prescription dawaaiyan bina doctor ke prescription ke nahi di jaati.</p>
+<p style="font-weight:800">Weekly Medicine Stock — pramukh categories <span style="color:#5c5880;font-weight:600">(har hafte update)</span></p>
+<div style="margin-top:8px"><span class="tag">Fever &amp; Pain</span><span class="tag">Diabetes Care</span><span class="tag">BP / Heart Care</span><span class="tag">Antibiotics (Prescription)</span><span class="tag">Vitamins &amp; Supplements</span><span class="tag">Baby Care</span><span class="tag">First Aid</span><span class="tag">Ayurveda</span></div>
+<div class="qr"><div class="qrbox">QR<br>CODE</div><p style="color:#5c5880;font-size:14.5px"><b style="color:#1e1b3a">Counter par QR code:</b> dukaan ke counter par laga QR scan karke yahi licence aur stock jaankari apne phone par dekhein. <span class="ph">QR yahan lagega</span><br>Khaas dawa ke stock ke liye WhatsApp par poochhein. Prescription dawaaiyan bina doctor ke prescription ke nahi di jaati.</p></div>
 </div></section>
-<section><h2>Samay aur Pata</h2><div class="grid">
-<div class="card"><h3>🕐 Khulne ka Samay</h3><p>[Subah __ baje — Raat __ baje]<br>[Saptah ke sab din / chhutti ka din]</p></div>
-<div class="card"><h3>📍 Pata</h3><p>Aman Medical Hall<br>Harola, Sector 4, Noida</p><p style="margin-top:10px"><a href="https://www.google.com/maps/search/Aman%20Medical%20Hall%20Harola%2C%20Sector%204%2C%20Noida" target="_blank" style="color:#0b6b3a;font-weight:700">Google Maps par dekhein →</a></p></div>
-<div class="card"><h3>📞 Sampark</h3><p>Phone: <a href="tel:+919899909460" style="color:#0b6b3a;font-weight:700">+919899909460</a><br>WhatsApp par prescription bhej sakte hain.</p></div>
+
+<section id="visit" class="reveal">
+<p class="kicker">Visit Us</p><h2>Samay, pata aur sampark</h2><p class="sub">Harola Sabzi Mandi ke paas — aana aasaan, parking bazaar mein hi.</p>
+<div class="info">
+<div class="icard"><h3>Khulne ka Samay</h3><p><b style="color:#1e1b3a">Subah 9:00 — Raat 10:00</b><br>Ravivaar aur Mangalvaar se Shanivaar<br><span style="font-size:13.5px">Somvaar ki timing ke liye call karke confirm karein.</span></p></div>
+<div class="icard"><h3>Pata</h3><p>Aman Medical Hall<br>C-101, Harola Sabzi Mandi, Sector-4,<br>Vyapar Marg, Noida — 201301</p><p style="margin-top:10px"><a class="link" href="https://www.google.com/maps/search/Aman+Medical+Hall+C-101+Harola+Sabzi+Mandi+Sector+4+Noida" target="_blank" rel="noopener">Google Maps par dekhein →</a></p></div>
+<div class="icard"><h3>Sampark</h3><p>Phone / WhatsApp:<br><a class="link" href="tel:+919899909460">+91 98999 09460</a><br>Prescription WhatsApp par bhej sakte hain.</p></div>
 </div></section>
-<footer><p><strong>Aman Medical Hall</strong> — Harola, Sector 4, Noida</p><p style="margin-top:8px">Demo website by AlgorithmBox — for approval</p></footer>
-<a class="float" href="https://wa.me/919899909460" target="_blank">💬 WhatsApp Karo</a>
+
+<footer>
+<b>Aman Medical Hall</b>
+<p>C-101, Harola Sabzi Mandi, Sector-4, Vyapar Marg, Noida — 201301 · +91 98999 09460</p>
+<p style="font-size:13px;margin-top:8px">Prescription medicines bina valid doctor prescription ke nahi di jaati.</p>
+<p class="demo">Demo website by AlgorithmBox — for approval</p>
+</footer>
+
+<a class="float-wa" href="https://wa.me/919899909460?text=Namaste%20Aman%20Medical%20Hall%2C%20dawa%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener" aria-label="WhatsApp karein"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg></a>
+<div class="mobilebar"><a class="mc" href="tel:+919899909460">Call Karo</a><a class="mw" href="https://wa.me/919899909460?text=Namaste%20Aman%20Medical%20Hall%2C%20dawa%20chahiye." target="_blank" rel="noopener">WhatsApp</a></div>
+
+<script>
+var cats=[
+["Fever & Pain","Bukhaar, dard ki dawa",'<path d="M14 4a4 4 0 014 4v7a5 5 0 11-8 0V8a4 4 0 014-4z"/><circle cx="14" cy="19" r="1.6"/>'],
+["Diabetes Care","Sugar ki roz ki dawa",'<path d="M12 3c3 4.5 6 8.2 6 11a6 6 0 11-12 0c0-2.8 3-6.5 6-11z"/>'],
+["BP & Heart","BP / dil ki dawa",'<path d="M12 20s-7-4.6-9-9a5 5 0 019-3 5 5 0 019 3c-2 4.4-9 9-9 9z"/><path d="M4 12h4l1.5-3 3 6L14 12h6"/>'],
+["Baby Care","Bachchon ki zaroorat",'<circle cx="12" cy="8" r="4"/><path d="M5 21c1-4 4-6 7-6s6 2 7 6"/>'],
+["Vitamins","Supplements & energy",'<rect x="4" y="9" width="16" height="7" rx="3.5" transform="rotate(-35 12 12)"/><path d="M9.5 8.5l5 7"/>'],
+["Personal Care","Skin, hair & hygiene",'<path d="M9 3h6M10 3v4l-2 3v10a1 1 0 001 1h6a1 1 0 001-1V10l-2-3V3"/><path d="M8 15h8"/>'],
+["First Aid","Patti, antiseptic aadi",'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a3 3 0 016 0v2M12 11v6M9 14h6"/>'],
+["Ayurveda","Jadi-buti, gharelu upaay",'<path d="M5 19C5 10 12 4 20 4c0 9-5 15-13 15M5 19c3-6 7-9 11-11"/>']];
+document.getElementById('tiles').innerHTML=cats.map(function(c){
+ return '<a class="tile" target="_blank" rel="noopener" href="https://wa.me/919899909460?text='+encodeURIComponent('Namaste Aman Medical Hall, mujhe '+c[0]+' category mein dawa chahiye.')+'"><span class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">'+c[2]+'</svg></span><b>'+c[0]+'</b><span>'+c[1]+'</span></a>';
+}).join('');
+document.getElementById('searchForm').addEventListener('submit',function(e){e.preventDefault();
+ var q=document.getElementById('searchInput').value.trim();
+ var msg=q?('Namaste Aman Medical Hall, kya "'+q+'" dawa uplabdh hai?'):'Namaste Aman Medical Hall, dawa ke baare mein jaankari chahiye.';
+ window.open('https://wa.me/919899909460?text='+encodeURIComponent(msg),'_blank');});
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.08});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+</script>
 </body></html>

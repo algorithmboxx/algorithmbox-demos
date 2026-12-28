@@ -1,54 +1,213 @@
-<!DOCTYPE html><html lang="hi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Medicure Chemists — Central Market, Sector 50, Noida | Medical Store</title>
+<!DOCTYPE html>
+<html lang="hi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Medicure Chemists — Central Market, Sector 50, Noida | Premium Pharmacy</title>
+<meta name="description" content="The Medicure Chemists, B-1/2 Central Market, Sector 50, Noida. Genuine medicines, WhatsApp prescription order. Call/WhatsApp +91 98990 57930">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&family=Inter:wght@400;500;600;700;800&family=Hind:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
-body{background:#f4faf6;color:#17301f;line-height:1.6}
-.banner{background:#0b6b3a;color:#fff;text-align:center;padding:8px;font-size:14px;font-weight:600}
-header{background:#fff;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 2px 10px rgba(0,0,0,.06);position:sticky;top:0;z-index:10}
-.logo{font-size:22px;font-weight:800;color:#0b6b3a} .logo span{color:#e8a020}
-.btns a{display:inline-block;padding:10px 18px;border-radius:30px;text-decoration:none;font-weight:700;margin-left:8px}
-.call{background:#0b6b3a;color:#fff} .wa{background:#25d366;color:#fff}
-.hero{background:linear-gradient(135deg,#0b6b3a,#12a150);color:#fff;padding:60px 5%;text-align:center}
-.hero h1{font-size:clamp(28px,5vw,44px);margin-bottom:10px} .hero p{font-size:18px;opacity:.95}
-section{padding:45px 5%;max-width:1100px;margin:auto} h2{color:#0b6b3a;font-size:28px;margin-bottom:18px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.card{background:#fff;border-radius:14px;padding:24px;box-shadow:0 3px 14px rgba(0,0,0,.06)}
-.card h3{color:#0b6b3a;margin-bottom:8px}
-.comp{background:#fff;border:2px solid #0b6b3a;border-radius:14px;padding:26px}
-.comp table{width:100%;border-collapse:collapse} .comp td{padding:10px;border-bottom:1px solid #e2efe6}
-.comp td:first-child{font-weight:700;width:40%}
-.tag{display:inline-block;background:#e6f4ec;color:#0b6b3a;padding:5px 12px;border-radius:20px;margin:4px;font-size:14px}
-footer{background:#0b3d22;color:#cfe8d8;text-align:center;padding:26px 5%;font-size:14px}
-.float{position:fixed;bottom:18px;right:18px;background:#25d366;color:#fff;padding:14px 20px;border-radius:30px;text-decoration:none;font-weight:800;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+:root{--slate:#0f172a;--slate2:#1e293b;--gold:#c9a24b;--gold2:#e7c878;--cream:#faf7f0;--ink:#1e293b;--mut:#64748b;--wa:#22c55e}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Inter','Hind',sans-serif;background:var(--cream);color:var(--ink);line-height:1.7}
+a{text-decoration:none;color:inherit}img{max-width:100%;display:block}
+.banner{background:var(--slate);color:var(--gold2);text-align:center;padding:9px 14px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid rgba(201,162,75,.4)}
+header{position:sticky;top:0;z-index:50;background:rgba(15,23,42,.96);backdrop-filter:blur(12px);color:#f1f5f9;box-shadow:0 10px 30px rgba(15,23,42,.35)}
+.hwrap{max-width:1200px;margin:auto;padding:14px 22px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:13px}
+.mono{width:48px;height:48px;border:1.5px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-family:'Playfair Display',serif;font-weight:700;color:var(--gold2);font-size:17px;letter-spacing:.05em}
+.logo b{font-family:'Playfair Display',serif;font-size:21px;letter-spacing:.01em;display:block;line-height:1.2}
+.logo small{color:#94a3b8;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
+nav{display:flex;gap:24px;font-size:13.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#cbd5e1}nav a:hover{color:var(--gold2)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 21px;border-radius:999px;font-weight:700;font-size:14px;transition:.25s;border:1.5px solid transparent}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1405;box-shadow:0 10px 24px rgba(201,162,75,.35)}.btn-gold:hover{transform:translateY(-2px)}
+.btn-line{border-color:rgba(231,200,120,.65);color:var(--gold2)}.btn-line:hover{background:rgba(201,162,75,.14)}
+.btn-dark{background:var(--slate);color:#fff}.btn-wa{background:var(--wa);color:#fff;box-shadow:0 10px 24px rgba(34,197,94,.3)}
+.hero{background:radial-gradient(900px 500px at 85% -10%,rgba(201,162,75,.28),transparent 60%),linear-gradient(160deg,#0b1220,var(--slate) 55%,#263449);color:#f8fafc;overflow:hidden}
+.hgrid{max-width:1200px;margin:auto;padding:78px 22px 84px;display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+.rule{width:64px;height:2px;background:var(--gold);margin-bottom:20px}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:12px;font-weight:700;color:var(--gold2)}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(42px,6vw,72px);line-height:1.06;font-weight:700;margin:16px 0 20px}
+.hero h1 em{color:var(--gold2)}
+.hero p.lead{font-size:18.5px;color:#cbd5e1;max-width:540px}
+.stars{color:var(--gold2);letter-spacing:3px;font-size:17px;margin-top:24px}
+.stars span{color:#e2e8f0;letter-spacing:0;font-size:14.5px;font-weight:600;margin-left:8px}
+.hcta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero-img{position:relative}
+.hero-img::before{content:"";position:absolute;inset:-16px 16px 16px -16px;border:1.5px solid rgba(201,162,75,.55);border-radius:6px;pointer-events:none}
+.hero-img img{width:100%;height:500px;object-fit:cover;border-radius:6px;box-shadow:0 36px 70px rgba(0,0,0,.5)}
+.cap{font-size:11.5px;color:#94a3b8;margin-top:10px;text-align:right}
+.float-card{position:absolute;left:-22px;bottom:40px;background:#fff;color:var(--ink);padding:16px 20px;border-radius:6px;border-left:4px solid var(--gold);box-shadow:0 22px 44px rgba(0,0,0,.35);animation:bob 4.5s ease-in-out infinite}
+.float-card b{font-family:'Playfair Display',serif;font-size:19px}.float-card small{display:block;color:var(--mut);font-weight:600;font-size:12.5px}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.trust{background:#fff;border-bottom:1px solid #ece5d3}
+.trust-in{max-width:1200px;margin:auto;padding:30px 22px;display:grid;grid-template-columns:repeat(4,1fr)}
+.trust div{text-align:center;padding:4px 14px}.trust div+div{border-left:1px solid #ece5d3}
+.trust b{font-family:'Playfair Display',serif;font-size:25px;color:var(--slate);display:block}
+.trust b i{color:var(--gold);font-style:normal}
+.trust span{font-size:12.5px;color:var(--mut);font-weight:600;letter-spacing:.04em}
+section{max-width:1200px;margin:auto;padding:76px 22px 10px}
+.kicker{letter-spacing:.22em;text-transform:uppercase;font-size:12px;font-weight:800;color:var(--gold)}
+h2{font-family:'Playfair Display',serif;font-size:clamp(31px,4.2vw,46px);line-height:1.15;margin:10px 0 12px;color:var(--slate)}
+h2 em{color:var(--gold)}
+.sub{color:var(--mut);max-width:660px;margin-bottom:36px;font-size:16.5px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.scard{background:#fff;border:1px solid #ece5d3;border-radius:8px;padding:30px 24px;transition:.35s;position:relative}
+.scard::before{content:"";position:absolute;top:0;left:24px;width:38px;height:3px;background:var(--gold)}
+.scard:hover{transform:translateY(-6px);box-shadow:0 26px 48px rgba(15,23,42,.13)}
+.scard .ic{width:54px;height:54px;border-radius:50%;background:var(--slate);color:var(--gold2);display:grid;place-items:center;margin-bottom:16px}
+.scard h3{font-family:'Playfair Display',serif;font-size:19px;margin-bottom:8px;color:var(--slate)}
+.scard p{color:var(--mut);font-size:14.5px}
+.scard a{display:inline-block;margin-top:15px;font-weight:800;color:#a07f2e;font-size:13.5px;letter-spacing:.05em;text-transform:uppercase}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.cat{background:#fff;border-radius:8px;overflow:hidden;border:1px solid #ece5d3;transition:.35s;display:block}
+.cat:hover{transform:translateY(-6px);box-shadow:0 28px 50px rgba(15,23,42,.16)}
+.cat .ph-wrap{height:150px;overflow:hidden;position:relative}
+.cat img{width:100%;height:100%;object-fit:cover;transition:.6s}.cat:hover img{transform:scale(1.08)}
+.cat .ph-wrap::after{content:"Representative image";position:absolute;right:8px;bottom:6px;font-size:9.5px;color:#fff;background:rgba(15,23,42,.55);padding:2px 7px;border-radius:999px}
+.cat .body{padding:18px 20px 20px}
+.cat h3{font-family:'Playfair Display',serif;font-size:18.5px;color:var(--slate);display:flex;justify-content:space-between;align-items:center}
+.cat h3 span{color:var(--gold);font-family:'Inter',sans-serif}
+.cat p{color:var(--mut);font-size:13.5px;margin-top:3px}
+.dark-band{background:linear-gradient(150deg,#0b1220,var(--slate2));color:#f1f5f9;margin-top:76px}
+.dark-band section{padding-top:66px;padding-bottom:70px}
+.dark-band h2{color:#fff}.dark-band .sub{color:#94a3b8}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{border:1px solid rgba(201,162,75,.35);border-radius:8px;padding:30px 26px;background:rgba(255,255,255,.03)}
+.step .num{font-family:'Playfair Display',serif;font-size:52px;color:var(--gold2);line-height:1}
+.step h3{font-family:'Playfair Display',serif;font-size:20px;margin:14px 0 8px}
+.step p{color:#cbd5e1;font-size:14.5px}
+.fsda{background:#fff;border:1px solid #e7ddc4;border-top:4px solid var(--gold);border-radius:8px;padding:34px;box-shadow:0 18px 42px rgba(15,23,42,.09)}
+.fsda table{width:100%;border-collapse:collapse;margin:14px 0}
+.fsda td{padding:13px 8px;border-bottom:1px solid #f1ead8;font-size:15px}.fsda td:first-child{font-weight:800;width:38%;color:var(--slate)}
+.ph{background:#faf3df;border:1.5px dashed var(--gold);border-radius:8px;padding:3px 10px;color:#8a6d24;font-weight:700;font-size:13.5px}
+.tag{display:inline-block;background:var(--cream);color:#6b5518;border:1px solid #e7ddc4;padding:6px 14px;border-radius:999px;margin:4px 3px;font-size:13.5px;font-weight:700}
+.qr{display:flex;gap:18px;align-items:center;background:var(--cream);border-radius:8px;padding:20px;margin-top:20px;flex-wrap:wrap}
+.qrbox{width:88px;height:88px;border:2.5px dashed var(--gold);border-radius:8px;display:grid;place-items:center;font-weight:800;color:#a07f2e;background:#fff;font-size:13px;text-align:center}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding-bottom:80px}
+.icard{background:var(--slate);color:#e2e8f0;border-radius:8px;padding:30px 26px}
+.icard h3{font-family:'Playfair Display',serif;color:var(--gold2);font-size:20px;margin-bottom:10px}
+.icard p{color:#cbd5e1;font-size:15px}.icard a.link{color:var(--gold2);font-weight:800}
+footer{background:#0b1220;color:#94a3b8;padding:52px 22px 100px;text-align:center;border-top:2px solid var(--gold)}
+footer .fname{font-family:'Playfair Display',serif;color:#fff;font-size:26px}
+footer .demo{margin-top:16px;color:var(--gold2);font-weight:700;letter-spacing:.06em}
+.float-wa{position:fixed;right:20px;bottom:24px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 32px rgba(34,197,94,.5);animation:bob 3.5s ease-in-out infinite}
+.mobilebar{display:none}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}.reveal.in{opacity:1;transform:none}
+@media(max-width:960px){nav{display:none}.hgrid{grid-template-columns:1fr;padding-top:52px}.hero-img img{height:340px}.grid4,.cats{grid-template-columns:repeat(2,1fr)}.steps,.info{grid-template-columns:1fr}.trust-in{grid-template-columns:repeat(2,1fr);gap:20px}.trust div+div{border:0}
+.mobilebar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:70;box-shadow:0 -6px 24px rgba(0,0,0,.25)}
+.mobilebar a{padding:16px;text-align:center;font-weight:800}.mobilebar .mc{background:var(--slate);color:var(--gold2)}.mobilebar .mw{background:var(--wa);color:#fff}
+.float-wa{bottom:86px}footer{padding-bottom:126px}.float-card{left:10px}}
+@media(max-width:520px){.cats,.grid4{grid-template-columns:1fr 1fr;gap:12px}.cat .ph-wrap{height:104px}.cat .body{padding:13px 14px}.scard{padding:22px 16px}}
 </style></head><body>
 <div class="banner">Demo website by AlgorithmBox — for approval</div>
-<header><div class="logo">✚ The Medicure Chemists</div><div class="btns"><a class="call" href="tel:+919899057930">📞 Call Karo</a><a class="wa" href="https://wa.me/919899057930" target="_blank">WhatsApp</a></div></header>
-<div class="hero"><h1>The Medicure Chemists</h1><p>Central Market, Sector 50, Noida</p><p>Aapki sehat, hamari zimmedari — sahi dawa, sahi salah.</p></div>
-<section><h2>Hamare Baare Mein</h2><p>The Medicure Chemists, Central Market, Sector 50, Noida mein sthit aapka apna medical store hai. Yahan aapko roz-marra ki dawaaiyan, doctor ke prescription ki medicines aur sehat se judi zaroori cheezein milti hain. Koi bhi dawa chahiye ho, call ya WhatsApp par poochh sakte hain.</p></section>
-<section><h2>Hamari Services</h2><div class="grid">
-<div class="card"><h3>💊 Sabhi Dawaaiyan</h3><p>Prescription aur general medicines uplabdh. Dawa ki uplabdhta ke liye WhatsApp par photo bhejkar poochhein.</p></div>
-<div class="card"><h3>🛵 Home Delivery Enquiry</h3><p>Ghar baithe dawa mangwane ke liye call ya WhatsApp par sampark karein.</p></div>
-<div class="card"><h3>🩺 BP / Sugar Check Enquiry</h3><p>BP aur sugar check ki suvidha ke baare mein dukaan par ya phone par jaankari lein.</p></div>
-<div class="card"><h3>🧴 Daily Care Products</h3><p>Personal care, baby care aur first-aid se judi cheezein bhi milti hain.</p></div>
+<header><div class="hwrap">
+<a class="logo" href="#"><span class="mono">TM</span><span><b>The Medicure Chemists</b><small>Central Market · Sector 50 · Noida</small></span></a>
+<nav><a href="#services">Services</a><a href="#categories">Categories</a><a href="#order">Order</a><a href="#visit">Visit</a></nav>
+<div style="display:flex;gap:9px"><a class="btn btn-line" href="tel:+919899057930">Call Karo</a><a class="btn btn-gold" href="https://wa.me/919899057930?text=Namaste%20The%20Medicure%20Chemists%2C%20mujhe%20dawa%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">WhatsApp</a></div>
+</div></header>
+
+<div class="hero"><div class="hgrid">
+<div>
+<div class="rule"></div>
+<p class="eyebrow">Sector 50, Noida · Premium Pharmacy</p>
+<h1>Sehat ka bharosa,<br><em>saalon ka saath.</em></h1>
+<p class="lead">Genuine medicines, dhyaan se di gayi salah aur WhatsApp par aasaan order — Central Market, Sector 50 se aapke parivaar ki seva mein.</p>
+<div class="stars">★★★★★<span>80+ five-star Google reviews — jaisa unke Instagram par bataya gaya hai</span></div>
+<div class="hcta"><a class="btn btn-gold" href="https://wa.me/919899057930?text=Namaste%2C%20main%20apna%20prescription%20bhej%20raha%2Frahi%20hoon.%20Kripya%20dawa%20ki%20uplabdhta%20batayein." target="_blank" rel="noopener">Prescription Bhejein</a><a class="btn btn-line" href="tel:+919899057930">+91 98990 57930</a></div>
+</div>
+<div class="hero-img">
+<img src="https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=1000&q=80" alt="Pharmacy ki shelves par dawaaiyan — representative image">
+<div class="float-card"><b>Subah 9 — Raat 10</b><small>Roz khula · Central Market, Sector 50</small></div>
+<p class="cap">Representative image</p>
+</div>
+</div></div>
+
+<div class="trust"><div class="trust-in">
+<div><b>80<i>+</i></b><span>Five-star Google reviews*</span></div>
+<div><b>4.4<i>★</i></b><span>193 ratings — Justdial listing</span></div>
+<div><b>2001</b><span>Se seva — Justdial listing anusaar</span></div>
+<div><b>9–10</b><span>Roz subah 9 se raat 10 tak</span></div>
+</div></div>
+
+<section id="services" class="reveal">
+<p class="kicker">Our Services · Hamari Seva</p>
+<h2>Har seva, <em>poori zimmedari</em> ke saath</h2>
+<p class="sub">Dukaan par aayein ya phone se order karein — sahi dawa, sahi jaankari, bina jhanjhat.</p>
+<div class="grid4">
+<div class="scard"><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span><h3>WhatsApp Prescription Order</h3><p>Doctor ke prescription ki photo WhatsApp par bhejein, uplabdhta ki pushti wahin milegi.</p><a href="https://wa.me/919899057930?text=Namaste%2C%20prescription%20bhej%20raha%2Frahi%20hoon." target="_blank" rel="noopener">Prescription bhejein →</a></div>
+<div class="scard"><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7z"/><circle cx="7" cy="19" r="1.8"/><circle cx="17" cy="19" r="1.8"/></svg></span><h3>Home Delivery Enquiry</h3><p>Ghar baithe dawa mangwane ke liye call ya WhatsApp par delivery ki jaankari lein.</p><a href="https://wa.me/919899057930?text=Namaste%2C%20home%20delivery%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">Delivery poochhein →</a></div>
+<div class="scard"><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3 12h4l2.5-6 4 12L16 12h5"/></svg></span><h3>BP / Sugar Check Enquiry</h3><p>BP aur sugar check ki suvidha ke baare mein dukaan ya phone par jaankari lein.</p><a href="tel:+919899057930">Call karke poochhein →</a></div>
+<div class="scard"><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M18 8a6 6 0 10-12 0c0 7-3 8-3 8h18s-3-1-3-8M10 21a2 2 0 004 0"/></svg></span><h3>Monthly Medicine Reminder</h3><p>Roz ki dawa khatm hone se pehle yaad dilane ke liye WhatsApp par naam likhwayein.</p><a href="https://wa.me/919899057930?text=Namaste%2C%20monthly%20medicine%20reminder%20ke%20liye%20mera%20naam%20likh%20lein." target="_blank" rel="noopener">Reminder set karein →</a></div>
 </div></section>
-<section><h2>UP FSDA Compliance Jaankari</h2><div class="comp">
-<p style="margin-bottom:14px">Uttar Pradesh FSDA ke nirdesh ke anusaar hamari jaankari:</p>
+
+<section id="categories" class="reveal">
+<p class="kicker">Categories · Shreniyan</p>
+<h2>Chunein apni <em>zaroorat</em></h2>
+<p class="sub">Category par tap karein — WhatsApp par seedha usi category ki dawa ke baare mein poochh sakte hain.</p>
+<div class="cats" id="cats"></div>
+</section>
+
+<div class="dark-band"><section id="order" class="reveal">
+<p class="kicker">How to Order</p>
+<h2>Teen steps, <em>aur dawa taiyaar</em></h2>
+<p class="sub">Bina line, bina intezaar — phone se hi kaam ho jayega.</p>
+<div class="steps">
+<div class="step"><div class="num">01</div><h3>Prescription Bhejein</h3><p>WhatsApp par prescription ki saaf photo ya dawa ka naam bhejein.</p></div>
+<div class="step"><div class="num">02</div><h3>Confirm Karein</h3><p>Dukaan se uplabdhta ki pushti milegi. Sawaal ho to call par baat karein.</p></div>
+<div class="step"><div class="num">03</div><h3>Dawa Lein</h3><p>Dukaan se lein ya home delivery ki jaankari lekar ghar mangwayein.</p></div>
+</div>
+</section></div>
+
+<section class="reveal">
+<p class="kicker">UP FSDA Jaankari</p>
+<h2>Licence &amp; stock — <em>pardarshi</em> jaankari</h2>
+<p class="sub">Uttar Pradesh FSDA ke nirdesh ke anusaar dukaan ki licence, pharmacist aur stock jaankari yahan di jayegi.</p>
+<div class="fsda">
 <table>
-<tr><td>Drug Licence No.</td><td>[yahan licence number aayega]</td></tr>
-<tr><td>Licence Holder</td><td>[licence holder ka naam]</td></tr>
-<tr><td>Registered Pharmacist</td><td>[naam + registration number]</td></tr>
-<tr><td>Dukaan ka Pata</td><td>Central Market, Sector 50, Noida</td></tr>
-<tr><td>Sampark</td><td>+919899057930</td></tr>
+<tr><td>Drug Licence No.</td><td><span class="ph">Yahan licence number aayega</span></td></tr>
+<tr><td>Licence Holder</td><td><span class="ph">Licence holder ka naam</span></td></tr>
+<tr><td>Registered Pharmacist</td><td><span class="ph">Naam + registration number</span></td></tr>
+<tr><td>Dukaan ka Pata</td><td>B-1/2, Central Market, Sector-50, Noida (Noida City Centre Metro Station ke paas)</td></tr>
+<tr><td>Sampark</td><td><a href="tel:+919899057930" style="font-weight:800;color:#a07f2e">+91 98990 57930</a></td></tr>
 </table>
-<p style="margin-top:16px"><strong>Medicine Stock List</strong> — har hafte update ki jaati hai. Kuch pramukh categories:</p>
-<div><span class="tag">Fever &amp; Pain</span><span class="tag">Diabetes Care</span><span class="tag">BP / Heart Care</span><span class="tag">Antibiotics (Prescription)</span><span class="tag">Vitamins &amp; Supplements</span><span class="tag">Baby Care</span><span class="tag">First Aid</span></div>
-<p style="margin-top:10px;font-size:14px;color:#555">Kisi khaas dawa ke stock ke liye WhatsApp par poochhein. Prescription dawaaiyan bina doctor ke prescription ke nahi di jaati.</p>
+<p style="font-weight:800;color:#0f172a">Weekly Medicine Stock — pramukh categories <span style="color:#64748b;font-weight:600">(har hafte update)</span></p>
+<div style="margin-top:8px"><span class="tag">Fever &amp; Pain</span><span class="tag">Diabetes Care</span><span class="tag">BP / Heart Care</span><span class="tag">Antibiotics (Prescription)</span><span class="tag">Vitamins &amp; Supplements</span><span class="tag">Baby Care</span><span class="tag">First Aid</span><span class="tag">Ayurveda</span></div>
+<div class="qr"><div class="qrbox">QR<br>CODE</div><p style="color:#64748b;font-size:14.5px"><b style="color:#0f172a">Counter par QR code:</b> dukaan ke counter par laga QR scan karke yahi licence aur stock jaankari apne phone par dekhein. <span class="ph">QR yahan lagega</span><br>Khaas dawa ke stock ke liye WhatsApp par poochhein. Prescription dawaaiyan bina doctor ke prescription ke nahi di jaati.</p></div>
 </div></section>
-<section><h2>Samay aur Pata</h2><div class="grid">
-<div class="card"><h3>🕐 Khulne ka Samay</h3><p>[Subah __ baje — Raat __ baje]<br>[Saptah ke sab din / chhutti ka din]</p></div>
-<div class="card"><h3>📍 Pata</h3><p>The Medicure Chemists<br>Central Market, Sector 50, Noida</p><p style="margin-top:10px"><a href="https://www.google.com/maps/search/The%20Medicure%20Chemists%20Central%20Market%2C%20Sector%2050%2C%20Noida" target="_blank" style="color:#0b6b3a;font-weight:700">Google Maps par dekhein →</a></p></div>
-<div class="card"><h3>📞 Sampark</h3><p>Phone: <a href="tel:+919899057930" style="color:#0b6b3a;font-weight:700">+919899057930</a><br>WhatsApp par prescription bhej sakte hain.</p></div>
+
+<section id="visit" class="reveal">
+<p class="kicker">Visit Us · Aayein</p>
+<h2>Samay, pata <em>aur sampark</em></h2>
+<p class="sub">Central Market, Sector 50 — Noida City Centre Metro Station ke paas.</p>
+<div class="info">
+<div class="icard"><h3>Khulne ka Samay</h3><p><b style="color:#fff">Subah 9:00 — Raat 10:00</b><br>Somvaar se Ravivaar, roz khula</p></div>
+<div class="icard"><h3>Pata</h3><p>The Medicure Chemists<br>B-1/2, Central Market, Sector-50,<br>Noida, Uttar Pradesh</p><p style="margin-top:10px"><a class="link" href="https://www.google.com/maps/search/The+Medicure+Chemists+B-1%2F2+Central+Market+Sector+50+Noida" target="_blank" rel="noopener">Google Maps par dekhein →</a></p></div>
+<div class="icard"><h3>Sampark</h3><p>Phone / WhatsApp:<br><a class="link" href="tel:+919899057930">+91 98990 57930</a><br>Prescription WhatsApp par bhej sakte hain.</p></div>
 </div></section>
-<footer><p><strong>The Medicure Chemists</strong> — Central Market, Sector 50, Noida</p><p style="margin-top:8px">Demo website by AlgorithmBox — for approval</p></footer>
-<a class="float" href="https://wa.me/919899057930" target="_blank">💬 WhatsApp Karo</a>
+
+<footer>
+<p class="fname">The Medicure Chemists</p>
+<p>B-1/2, Central Market, Sector-50, Noida · +91 98990 57930</p>
+<p style="font-size:12.5px;margin-top:10px">*80+ five-star Google reviews ka daava dukaan ke Instagram (@themedicurechemists_) par bataya gaya hai. Prescription medicines bina valid doctor prescription ke nahi di jaati.</p>
+<p class="demo">Demo website by AlgorithmBox — for approval</p>
+</footer>
+
+<a class="float-wa" href="https://wa.me/919899057930?text=Namaste%20The%20Medicure%20Chemists%2C%20dawa%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener" aria-label="WhatsApp karein"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1z"/></svg></a>
+<div class="mobilebar"><a class="mc" href="tel:+919899057930">Call Karo</a><a class="mw" href="https://wa.me/919899057930?text=Namaste%20The%20Medicure%20Chemists%2C%20dawa%20chahiye." target="_blank" rel="noopener">WhatsApp</a></div>
+
+<script>
+var cats=[
+["Fever & Pain","Bukhaar aur dard ki dawa","1585435557343-3b092031a831"],
+["Diabetes Care","Sugar ki roz ki dawa","1576091160399-112ba8d25d1d"],
+["BP & Heart","BP aur dil ki dawa","1550831107-1553da8c8464"],
+["Baby Care","Bachchon ki har zaroorat","1515488042361-ee00e0ddd4e4"],
+["Vitamins","Supplements aur energy","1490645935967-10de6ba17061"],
+["Personal Care","Skin, hair aur hygiene","1608571423902-eed4a5ad8108"],
+["First Aid","Patti, antiseptic aadi","1584362917165-526a968579e8"],
+["Ayurveda","Jadi-buti aur gharelu upaay","1471193945509-9ad0617afabf"]];
+document.getElementById('cats').innerHTML=cats.map(function(c){
+ return '<a class="cat" target="_blank" rel="noopener" href="https://wa.me/919899057930?text='+encodeURIComponent('Namaste The Medicure Chemists, mujhe '+c[0]+' category mein dawa chahiye.')+'"><span class="ph-wrap" style="display:block"><img loading="lazy" src="https://images.unsplash.com/photo-'+c[2]+'?w=700&q=80" alt="'+c[0]+' — representative image"></span><span class="body" style="display:block"><h3>'+c[0]+' <span>→</span></h3><p>'+c[1]+'</p></span></a>';
+}).join('');
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.08});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+</script>
 </body></html>

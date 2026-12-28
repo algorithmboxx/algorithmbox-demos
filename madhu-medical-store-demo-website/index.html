@@ -1,54 +1,167 @@
-<!DOCTYPE html><html lang="hi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Madhu Medical Store — Sector 63 Road, Noida | Medical Store</title>
+<!DOCTYPE html>
+<html lang="hi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Madhu Medical Store — Sector 63 Road, Noida | Pharmacy & Medical Store</title>
+<meta name="description" content="Madhu Medical Store, Sector 63 Road, Noida, Uttar Pradesh 201309. Roz 8 AM–10 PM. WhatsApp par prescription bhejein aur dawa ki uplabdhta confirm karein.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Hind:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
-body{background:#f4faf6;color:#17301f;line-height:1.6}
-.banner{background:#0b6b3a;color:#fff;text-align:center;padding:8px;font-size:14px;font-weight:600}
-header{background:#fff;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 2px 10px rgba(0,0,0,.06);position:sticky;top:0;z-index:10}
-.logo{font-size:22px;font-weight:800;color:#0b6b3a} .logo span{color:#e8a020}
-.btns a{display:inline-block;padding:10px 18px;border-radius:30px;text-decoration:none;font-weight:700;margin-left:8px}
-.call{background:#0b6b3a;color:#fff} .wa{background:#25d366;color:#fff}
-.hero{background:linear-gradient(135deg,#0b6b3a,#12a150);color:#fff;padding:60px 5%;text-align:center}
-.hero h1{font-size:clamp(28px,5vw,44px);margin-bottom:10px} .hero p{font-size:18px;opacity:.95}
-section{padding:45px 5%;max-width:1100px;margin:auto} h2{color:#0b6b3a;font-size:28px;margin-bottom:18px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.card{background:#fff;border-radius:14px;padding:24px;box-shadow:0 3px 14px rgba(0,0,0,.06)}
-.card h3{color:#0b6b3a;margin-bottom:8px}
-.comp{background:#fff;border:2px solid #0b6b3a;border-radius:14px;padding:26px}
-.comp table{width:100%;border-collapse:collapse} .comp td{padding:10px;border-bottom:1px solid #e2efe6}
-.comp td:first-child{font-weight:700;width:40%}
-.tag{display:inline-block;background:#e6f4ec;color:#0b6b3a;padding:5px 12px;border-radius:20px;margin:4px;font-size:14px}
-footer{background:#0b3d22;color:#cfe8d8;text-align:center;padding:26px 5%;font-size:14px}
-.float{position:fixed;bottom:18px;right:18px;background:#25d366;color:#fff;padding:14px 20px;border-radius:30px;text-decoration:none;font-weight:800;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+:root{--primary:#0891b2;--deep:#062a4a;--accent:#5eead4;--soft:#e0f7fa;--bg:#f2fbfd;--ink:#1d2430;--muted:#5b6472;--wa:#1faa55;--radius:20px}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Hind',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+h1,h2,h3{font-family:'Sora',sans-serif,'Hind',sans-serif;line-height:1.15}
+img{max-width:100%;display:block}a{color:inherit}
+.banner{background:var(--deep);color:#fff;text-align:center;padding:9px 16px;font-size:13.5px;font-weight:600}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);box-shadow:0 4px 24px rgba(20,20,40,.07)}
+.header-in{max-width:1180px;margin:auto;padding:13px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none}.logo-mark{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,var(--primary),var(--deep));color:#fff;display:grid;place-items:center;font-size:24px;font-weight:800;box-shadow:0 8px 20px rgba(8,90,120,.13)}
+.logo strong{display:block;font-size:19px;line-height:1.1;color:var(--deep)}.logo small{color:var(--muted);font-size:12.5px}
+nav{display:flex;gap:22px}nav a{text-decoration:none;font-weight:600;font-size:15px}nav a:hover{color:var(--primary)}
+.header-cta{display:flex;gap:9px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px;transition:.25s;border:2px solid transparent}
+.btn svg{width:18px;height:18px;flex:none}.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--primary);color:#fff}.btn-wa{background:var(--wa);color:#fff;box-shadow:0 10px 24px rgba(31,170,85,.3)}
+.btn-ghost{background:#fff;border-color:#e3e6ee;color:var(--deep)}.light-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-sm{padding:9px 16px;font-size:14px}
+.wrap{max-width:1180px;margin:auto;padding:64px 20px}
+.hero{position:relative;overflow:hidden}
+.hero{background:linear-gradient(145deg,#062a4a 0%,#075e75 55%,#0aa6b8 130%);color:#fff}
+.hero .wrap{padding-top:58px;padding-bottom:78px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.hero h1 span{color:#5eead4}.hero .hi-big{color:#a5f3fc}.hero-text>p{color:rgba(255,255,255,.86)}
+.hero .pill{background:rgba(255,255,255,.14);color:#cffafe;border:1px solid rgba(255,255,255,.25)}
+.hero .trust span{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.22)}
+@media(max-width:960px){.hero-grid{grid-template-columns:1fr}}
+.pill{display:inline-block;background:var(--soft);color:var(--deep);font-weight:700;font-size:13px;padding:7px 14px;border-radius:999px;margin-bottom:18px}
+.hero h1{font-size:clamp(36px,5.6vw,60px)}.hero h1 span{color:var(--primary)}
+.hi-big{font-size:20px;font-weight:700;color:var(--deep);margin:14px 0 8px}
+.hero-text>p{color:var(--muted);font-size:17px;max-width:540px}
+.search{margin:26px 0 20px;display:flex;align-items:center;gap:8px;background:#fff;border:2px solid #eceef4;border-radius:999px;padding:6px 6px 6px 18px;box-shadow:0 14px 34px rgba(20,20,40,.1);max-width:560px}
+.search svg{width:20px;height:20px;color:var(--primary);flex:none}
+.search input{flex:1;border:0;outline:0;font:inherit;font-size:15.5px;min-width:0;background:transparent;color:#1d2430}
+.search button{border:0;cursor:pointer;background:var(--primary);color:#fff;font:inherit;font-weight:700;padding:11px 22px;border-radius:999px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:11px;margin-top:8px}
+.trust{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.trust span{background:#fff;border:1px solid #eceef4;padding:7px 13px;border-radius:999px;font-size:13.5px;font-weight:600;color:var(--deep)}
+.hero-img{position:relative}.hero-img img{width:100%;height:100%;min-height:380px;object-fit:cover;border-radius:var(--radius)}
+.hero-img figcaption,.gallery figcaption{position:absolute;left:12px;bottom:12px;background:rgba(0,0,0,.62);color:#fff;font-size:11.5px;padding:4px 10px;border-radius:999px}
+.float-card{position:absolute;left:-18px;bottom:44px;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 18px 40px rgba(20,20,40,.18);animation:floaty 4s ease-in-out infinite}
+.float-card strong{display:block;color:var(--deep)}.float-card small{color:var(--muted)}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.phone-wrap{position:relative;display:flex;justify-content:center}
+.phone{width:min(340px,92vw);background:#fff;border-radius:38px;padding:16px;box-shadow:0 34px 70px rgba(3,40,60,.35);border:8px solid #10222e;position:relative;z-index:2;animation:floaty 5s ease-in-out infinite;color:#1d2430}
+.phone-notch{width:110px;height:20px;background:#10222e;border-radius:0 0 14px 14px;margin:-16px auto 12px}
+.phone-head{display:flex;align-items:center;gap:10px;border-bottom:1px solid #eef1f5;padding-bottom:12px}
+.avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--deep));color:#fff;display:grid;place-items:center;font-weight:800;font-size:19px}
+.phone-head strong{display:block;line-height:1.15;font-size:15px}.phone-head small{color:var(--muted)}
+.online{margin-left:auto;font-size:11.5px;color:var(--wa);font-weight:700}
+.chat{background:#e9f5ee;border-radius:18px;padding:14px;margin:14px 0;display:grid;gap:9px}
+.bubble{padding:10px 13px;border-radius:15px;font-size:14px;line-height:1.45;max-width:88%}
+.in-b{background:#fff;border-bottom-left-radius:4px}.out-b{background:#c9f0d4;margin-left:auto;border-bottom-right-radius:4px}
+.phone-actions{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:13px}
+.phone-actions span{font-size:12px;font-weight:700;background:var(--soft);color:var(--deep);padding:6px 11px;border-radius:999px}
+.phone-cta{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--wa);color:#fff;text-decoration:none;font-weight:700;padding:13px;border-radius:999px}
+.phone-cta svg{width:18px;height:18px}
+.hero-img.small{position:absolute;right:-30px;bottom:-34px;width:230px;z-index:1}
+.hero-img.small img{min-height:170px;height:170px}
+.sec-head{max-width:640px;margin-bottom:36px}.sec-head h2{font-size:clamp(30px,4.4vw,44px);margin:10px 0}
+.sec-head p{color:var(--muted);font-size:16.5px}
+.kicker{text-transform:uppercase;letter-spacing:.14em;font-size:12.5px;font-weight:800;color:var(--primary)}
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.cat{background:#fff;border-radius:var(--radius);padding:26px 20px;text-decoration:none;box-shadow:0 10px 30px rgba(8,90,120,.13);transition:.3s}
+.cat:hover{transform:translateY(-6px)}
+.cat-ic{width:56px;height:56px;border-radius:18px;background:var(--soft);color:var(--primary);display:grid;place-items:center;margin-bottom:15px}
+.cat-ic svg{width:29px;height:29px}.cat strong{display:block;font-size:17.5px;color:var(--deep)}
+.cat small{display:block;color:var(--muted);margin:2px 0 10px}.cat em{font-style:normal;font-weight:700;font-size:13.5px;color:var(--wa)}
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.svc{background:#fff;border-radius:var(--radius);padding:28px 22px;box-shadow:0 10px 30px rgba(8,90,120,.13);position:relative;overflow:hidden}
+.svc::before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,var(--primary),var(--accent))}
+.svc-no{font-size:34px;font-weight:800;color:transparent;-webkit-text-stroke:1.5px var(--primary);line-height:1}
+.svc h3{margin:12px 0 2px;font-size:19px;color:var(--deep)}.svc .hi{color:var(--primary);font-weight:700;margin-bottom:8px}
+.svc p{color:var(--muted);font-size:15px}.svc a{display:inline-block;margin-top:14px;font-weight:800;color:var(--wa);text-decoration:none}
+.how{background:linear-gradient(140deg,var(--deep),var(--primary));color:#fff}
+.how .kicker{color:var(--accent)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:34px}
+.step{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:30px 24px}
+.step span{width:52px;height:52px;border-radius:50%;background:#fff;color:var(--deep);display:grid;place-items:center;font-size:22px;font-weight:800;margin-bottom:16px}
+.step h3{margin-bottom:8px;font-size:20px}.step p{color:rgba(255,255,255,.88);font-size:15.5px}
+.center{text-align:center}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.gallery figure{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:0 16px 38px rgba(8,90,120,.13)}
+.gallery img{height:260px;width:100%;object-fit:cover;transition:.5s}.gallery figure:hover img{transform:scale(1.06)}
+.fsda{background:#fff;border-radius:calc(var(--radius) + 8px);padding:42px;display:grid;grid-template-columns:1fr 1.1fr;gap:40px;box-shadow:0 18px 46px rgba(8,90,120,.13);border-top:6px solid var(--primary)}
+.fsda h2{font-size:32px;margin:10px 0}.fsda p{color:var(--muted)}
+.qr-note{margin-top:20px;background:var(--soft);border-radius:16px;padding:17px 19px;color:var(--deep);font-size:15px}
+.fsda-list div{display:grid;grid-template-columns:190px 1fr;gap:16px;padding:15px 0;border-bottom:1px dashed #e2e5ee}
+.fsda-list dt{font-weight:800;color:var(--deep)}.fsda-list dd{color:var(--muted)}
+.visit{background:linear-gradient(135deg,var(--soft),#fff);border-radius:calc(var(--radius) + 8px);padding:42px;display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center;box-shadow:0 18px 46px rgba(8,90,120,.13)}
+.visit h2{font-size:34px;margin:10px 0 6px}.addr{font-size:17px;color:var(--muted)}
+.visit-list{list-style:none;margin:20px 0 24px;display:grid;gap:10px}.visit-list a{color:var(--primary);font-weight:800;text-decoration:none}
+.map-card iframe{width:100%;height:320px;border:0;border-radius:var(--radius)}
+.map-card span{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+footer{background:var(--deep);color:rgba(255,255,255,.88);padding:44px 20px 60px;text-align:center}
+footer strong{color:#fff;font-size:20px}footer a{color:#fff;font-weight:700}
+.demo-line{margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.2);font-weight:700;color:var(--accent)}
+.float-wa{position:fixed;right:20px;bottom:96px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 16px 36px rgba(31,170,85,.45);animation:floaty 3.6s ease-in-out infinite}
+.float-wa svg{width:30px;height:30px}
+.mobile-bar{display:none}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:960px){nav{display:none}.cat-grid,.svc-grid{grid-template-columns:repeat(2,1fr)}.steps,.gallery{grid-template-columns:1fr 1fr}.fsda,.visit{grid-template-columns:1fr}}
+@media(max-width:640px){
+ .wrap{padding:48px 16px}.header-cta .btn-primary{display:none}.logo small{display:none}
+ .cat-grid{grid-template-columns:repeat(2,1fr);gap:12px}.svc-grid,.steps,.gallery{grid-template-columns:1fr}
+ .fsda,.visit{padding:28px 20px}.fsda-list div{grid-template-columns:1fr;gap:3px}
+ .hero-img img{min-height:260px}.float-card{left:12px}.hero-img.small{display:none}
+ .mobile-bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:70;box-shadow:0 -8px 28px rgba(0,0,0,.18)}
+ .mobile-bar a{display:flex;align-items:center;justify-content:center;gap:8px;padding:16px;color:#fff;text-decoration:none;font-weight:800;font-size:16px}
+ .mobile-bar a svg{width:19px;height:19px}.mb-call{background:var(--deep)}.mb-wa{background:var(--wa)}
+ .float-wa{bottom:82px;width:54px;height:54px}footer{padding-bottom:130px}
+}
 </style></head><body>
 <div class="banner">Demo website by AlgorithmBox — for approval</div>
-<header><div class="logo">✚ Madhu Medical Store</div><div class="btns"><a class="call" href="tel:+919711835641">📞 Call Karo</a><a class="wa" href="https://wa.me/919711835641" target="_blank">WhatsApp</a></div></header>
-<div class="hero"><h1>Madhu Medical Store</h1><p>Sector 63 Road, Noida</p><p>Aapki sehat, hamari zimmedari — sahi dawa, sahi salah.</p></div>
-<section><h2>Hamare Baare Mein</h2><p>Madhu Medical Store, Sector 63 Road, Noida mein sthit aapka apna medical store hai. Yahan aapko roz-marra ki dawaaiyan, doctor ke prescription ki medicines aur sehat se judi zaroori cheezein milti hain. Koi bhi dawa chahiye ho, call ya WhatsApp par poochh sakte hain.</p></section>
-<section><h2>Hamari Services</h2><div class="grid">
-<div class="card"><h3>💊 Sabhi Dawaaiyan</h3><p>Prescription aur general medicines uplabdh. Dawa ki uplabdhta ke liye WhatsApp par photo bhejkar poochhein.</p></div>
-<div class="card"><h3>🛵 Home Delivery Enquiry</h3><p>Ghar baithe dawa mangwane ke liye call ya WhatsApp par sampark karein.</p></div>
-<div class="card"><h3>🩺 BP / Sugar Check Enquiry</h3><p>BP aur sugar check ki suvidha ke baare mein dukaan par ya phone par jaankari lein.</p></div>
-<div class="card"><h3>🧴 Daily Care Products</h3><p>Personal care, baby care aur first-aid se judi cheezein bhi milti hain.</p></div>
-</div></section>
-<section><h2>UP FSDA Compliance Jaankari</h2><div class="comp">
-<p style="margin-bottom:14px">Uttar Pradesh FSDA ke nirdesh ke anusaar hamari jaankari:</p>
-<table>
-<tr><td>Drug Licence No.</td><td>[yahan licence number aayega]</td></tr>
-<tr><td>Licence Holder</td><td>[licence holder ka naam]</td></tr>
-<tr><td>Registered Pharmacist</td><td>[naam + registration number]</td></tr>
-<tr><td>Dukaan ka Pata</td><td>Sector 63 Road, Noida</td></tr>
-<tr><td>Sampark</td><td>+919711835641</td></tr>
-</table>
-<p style="margin-top:16px"><strong>Medicine Stock List</strong> — har hafte update ki jaati hai. Kuch pramukh categories:</p>
-<div><span class="tag">Fever &amp; Pain</span><span class="tag">Diabetes Care</span><span class="tag">BP / Heart Care</span><span class="tag">Antibiotics (Prescription)</span><span class="tag">Vitamins &amp; Supplements</span><span class="tag">Baby Care</span><span class="tag">First Aid</span></div>
-<p style="margin-top:10px;font-size:14px;color:#555">Kisi khaas dawa ke stock ke liye WhatsApp par poochhein. Prescription dawaaiyan bina doctor ke prescription ke nahi di jaati.</p>
-</div></section>
-<section><h2>Samay aur Pata</h2><div class="grid">
-<div class="card"><h3>🕐 Khulne ka Samay</h3><p>[Subah __ baje — Raat __ baje]<br>[Saptah ke sab din / chhutti ka din]</p></div>
-<div class="card"><h3>📍 Pata</h3><p>Madhu Medical Store<br>Sector 63 Road, Noida</p><p style="margin-top:10px"><a href="https://www.google.com/maps/search/Madhu%20Medical%20Store%20Sector%2063%20Road%2C%20Noida" target="_blank" style="color:#0b6b3a;font-weight:700">Google Maps par dekhein →</a></p></div>
-<div class="card"><h3>📞 Sampark</h3><p>Phone: <a href="tel:+919711835641" style="color:#0b6b3a;font-weight:700">+919711835641</a><br>WhatsApp par prescription bhej sakte hain.</p></div>
-</div></section>
-<footer><p><strong>Madhu Medical Store</strong> — Sector 63 Road, Noida</p><p style="margin-top:8px">Demo website by AlgorithmBox — for approval</p></footer>
-<a class="float" href="https://wa.me/919711835641" target="_blank">💬 WhatsApp Karo</a>
-</body></html>
+<header><div class="header-in">
+<a class="logo" href="#"><span class="logo-mark">+</span><span><strong>Madhu Medical Store</strong><small>Sector 63 Road, Noida · Roz 8 AM – 10 PM</small></span></a>
+<nav><a href="#categories">Categories</a><a href="#services">Services</a><a href="#order">Order Karein</a><a href="#visit">Pata &amp; Samay</a></nav>
+<div class="header-cta"><a class="btn btn-primary btn-sm" href="tel:+919711835641"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg> Call</a><a class="btn btn-wa btn-sm" href="https://wa.me/919711835641" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg> WhatsApp</a></div>
+</div></header>
+<section class="hero"><div class="wrap hero-grid">
+        <div class="hero-text reveal in"><span class="pill">Sector 63 Road, Noida · Roz 8 AM – 10 PM</span>
+        <h1>Dawa ki enquiry,<br><span>app jaisi aasan.</span></h1>
+        <p class="hi-big">प्रिस्क्रिप्शन भेजें, जवाब WhatsApp पर पाएँ।</p>
+        <p>Madhu Medical Store ke saath prescription bhejna, stock confirm karna aur monthly dawa ka reminder — sab kuch phone se, bina line mein lage.</p>
+        <form class="search" onsubmit="return searchWa(event)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search medicine / dawa ka naam…" aria-label="Dawa search karein"><button type="submit">Search</button></form>
+        <div class="hero-cta"><a class="btn btn-wa" href="https://wa.me/919711835641?text=Namaste%20Madhu%20Medical%20Store%2C%20mujhe%20dawa%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg> WhatsApp par order enquiry</a><a class="btn btn-ghost light-ghost" href="tel:+919711835641"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg> Call karein</a></div>
+        <div class="trust"><span>✓ Roz 8 AM – 10 PM</span><span>✓ Rx sirf prescription par</span><span>✓ Monthly reminder enquiry</span><span>✓ Sector 63, Noida</span></div></div>
+        <div class="phone-wrap reveal in"><div class="phone"><div class="phone-notch"></div><div class="phone-head"><span class="avatar">M</span><div><strong>Madhu Medical Store</strong><small>WhatsApp Order</small></div><span class="online">● Online enquiry</span></div>
+        <div class="chat"><p class="bubble in-b">Namaste! Prescription ki photo bhejein, hum uplabdhta confirm karte hain.</p><p class="bubble out-b">Ye raha mera prescription. Kya ye dawa uplabdh hai?</p><p class="bubble in-b">Dhanyavaad! Stock check karke keemat ke saath confirm karte hain.</p></div>
+        <div class="phone-actions"><span>Prescription bhejein</span><span>Stock poochhein</span><span>Reminder</span></div>
+        <a class="phone-cta" href="https://wa.me/919711835641?text=Namaste%20Madhu%20Medical%20Store%2C%20main%20apna%20prescription%20bhej%20raha/rahi%20hoon." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg> Abhi prescription bhejein</a></div>
+        <figure class="hero-img small"><img src="https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&w=1200&q=80" alt="Representative pharmacy image"><figcaption>Representative image</figcaption></figure></div>
+        </div></section>
+<main><section id="order" class="how"><div class="wrap"><div class="sec-head light reveal"><span class="kicker">How to Order · ऑर्डर कैसे करें</span><h2>Teen aasan steps mein<br>dawa ki enquiry</h2></div><div class="steps">
+      <article class="step reveal"><span>1</span><h3>Prescription bhejein</h3><p>WhatsApp par prescription ki photo ya dawa ka naam bhejein.</p></article>
+      <article class="step reveal"><span>2</span><h3>Uplabdhta confirm karein</h3><p>Store stock aur keemat confirm karega. Koi chhupa charge nahi — pehle jaankari, phir faisla.</p></article>
+      <article class="step reveal"><span>3</span><h3>Pickup ya delivery enquiry</h3><p>Dukaan se lein, ya apne area ke liye home delivery ki enquiry karein.</p></article></div>
+      <div class="center reveal"><a class="btn btn-wa" href="https://wa.me/919711835641?text=Namaste%20Madhu%20Medical%20Store%2C%20mujhe%20dawa%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg> WhatsApp par shuru karein</a></div></div></section><section id="categories" class="wrap"><div class="sec-head reveal"><span class="kicker">Categories · श्रेणियाँ</span><h2>Har zaroorat ki dawa,<br>ek hi jagah</h2><p>Category chunein aur WhatsApp par seedha enquiry bhejein. Prescription wali dawa sirf valid prescription par hi di jaayegi.</p></div><div class="cat-grid"><a class="cat reveal" href="https://wa.me/919711835641?text=Namaste%20Madhu%20Medical%20Store%2C%20mujhe%20Fever%20%26%20Pain%20category%20ki%20dawa/product%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener"><span class="cat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d='M14 4a2 2 0 1 0-4 0v9.3a4.5 4.5 0 1 0 4 0Z'/><circle cx='12' cy='17.5' r='1.6'/></svg></span><strong>Fever & Pain</strong><small>बुखार और दर्द</small><em>WhatsApp par poochhein →</em></a><a class="cat reveal" href="https://wa.me/919711835641?text=Namaste%20Madhu%20Medical%20Store%2C%20mujhe%20Diabetes%20category%20ki%20dawa/product%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener"><span class="cat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d='M12 3c3.5 4.2 6 7.6 6 10.5a6 6 0 1 1-12 0C6 10.6 8.5 7.2 12 3Z'/></svg></span><strong>Diabetes</strong><small>शुगर केयर</small><em>WhatsApp par poochhein →</em></a><a class="cat reveal" href="https://wa.me/919711835641?text=Namaste%20Madhu%20Medical%20Store%2C%20mujhe%20BP%20%26%20Heart%20category%20ki%20dawa/product%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener"><span class="cat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d='M12 20.5S4 15.5 4 9.8A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 8 2.8c0 5.7-8 10.7-8 10.7Z'/><path d='M6 12h3l1.5-3 2 5L14 12h4'/></svg></span><strong>BP & Heart</strong><small>बीपी और दिल</small><em>WhatsApp par poochhein →</em></a><a class="cat reveal" href="https://wa.me/919711835641?text=Namaste%20Madhu%20Medical%20Store%2C%20mujhe%20Baby%20Care%20category%20ki%20dawa/product%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener"><span class="cat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx='12' cy='9' r='5'/><path d='M12 4c.5-1.5 2-2 3.5-1.5M8.5 20c.8-2 2-3 3.5-3s2.7 1 3.5 3'/></svg></span><strong>Baby Care</strong><small>बेबी केयर</small><em>WhatsApp par poochhein →</em></a><a class="cat reveal" href="https://wa.me/919711835641?text=Namaste%20Madhu%20Medical%20Store%2C%20mujhe%20Vitamins%20category%20ki%20dawa/product%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener"><span class="cat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x='4' y='9' width='16' height='7' rx='3.5' transform='rotate(-35 12 12)'/><path d='m9.5 9.5 5 5'/></svg></span><strong>Vitamins</strong><small>विटामिन</small><em>WhatsApp par poochhein →</em></a><a class="cat reveal" href="https://wa.me/919711835641?text=Namaste%20Madhu%20Medical%20Store%2C%20mujhe%20Personal%20Care%20category%20ki%20dawa/product%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener"><span class="cat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d='M12 3l1.7 4.6L18 9l-4.3 1.4L12 15l-1.7-4.6L6 9l4.3-1.4Z'/><path d='M18.5 15l.8 2.2L21.5 18l-2.2.8-.8 2.2-.8-2.2L15.5 18l2.2-.8Z'/></svg></span><strong>Personal Care</strong><small>पर्सनल केयर</small><em>WhatsApp par poochhein →</em></a><a class="cat reveal" href="https://wa.me/919711835641?text=Namaste%20Madhu%20Medical%20Store%2C%20mujhe%20First%20Aid%20category%20ki%20dawa/product%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener"><span class="cat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x='4' y='6' width='16' height='14' rx='3'/><path d='M9 6V5a3 3 0 0 1 6 0v1M12 10v6M9 13h6'/></svg></span><strong>First Aid</strong><small>फर्स्ट एड</small><em>WhatsApp par poochhein →</em></a><a class="cat reveal" href="https://wa.me/919711835641?text=Namaste%20Madhu%20Medical%20Store%2C%20mujhe%20Ayurveda%20category%20ki%20dawa/product%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener"><span class="cat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d='M5 19C5 10 11 4.5 20 4c.5 9-5 15-14 15'/><path d='M5 19c2-6 6-10 11-12'/></svg></span><strong>Ayurveda</strong><small>आयुर्वेद</small><em>WhatsApp par poochhein →</em></a></div></section><section id="services" class="wrap"><div class="sec-head reveal"><span class="kicker">Services · सेवाएँ</span><h2>Sehat ki seva,<br>aapke phone par</h2></div><div class="svc-grid"><article class="svc reveal"><span class="svc-no">01</span><h3>WhatsApp Prescription</h3><p class="hi">प्रिस्क्रिप्शन भेजें</p><p>Doctor ke prescription ki saaf photo WhatsApp par bhejein. Store uplabdhta aur keemat ki jaankari wahin dega.</p><a href="https://wa.me/919711835641?text=Namaste%20Madhu%20Medical%20Store%2C%20main%20apna%20prescription%20bhej%20raha/rahi%20hoon.%20Kripya%20dawa%20ki%20uplabdhta%20batayein." target="_blank" rel="noopener">Prescription bhejein →</a></article><article class="svc reveal"><span class="svc-no">02</span><h3>Home Delivery Enquiry</h3><p class="hi">घर पर डिलीवरी पूछें</p><p>Apna area aur dawa ki list bhejein — delivery uplabdh hai ya nahi, store confirm karega.</p><a href="https://wa.me/919711835641?text=Namaste%20Madhu%20Medical%20Store%2C%20kya%20mere%20area%20mein%20home%20delivery%20uplabdh%20hai%3F" target="_blank" rel="noopener">Delivery poochhein →</a></article><article class="svc reveal"><span class="svc-no">03</span><h3>BP / Sugar Check Enquiry</h3><p class="hi">BP / शुगर जाँच</p><p>BP aur sugar check ki suvidha aur samay ke baare mein call ya WhatsApp par jaankari lein.</p><a href="https://wa.me/919711835641?text=Namaste%20Madhu%20Medical%20Store%2C%20BP/sugar%20check%20ki%20suvidha%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">Jaankari lein →</a></article><article class="svc reveal"><span class="svc-no">04</span><h3>Monthly Medicine Reminder</h3><p class="hi">मासिक रिमाइंडर</p><p>Har mahine ki regular dawa ke liye reminder ki enquiry karein, taaki dawa kabhi miss na ho.</p><a href="https://wa.me/919711835641?text=Namaste%20Madhu%20Medical%20Store%2C%20mujhe%20monthly%20medicine%20reminder%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">Reminder lagwayein →</a></article></div></section><section class="wrap"><div class="sec-head reveal"><span class="kicker">Gallery</span><h2>Pharmacy care,<br>roz ke liye</h2><p>Neeche ki tasveerein representative hain — dukaan ki asal photo approval ke baad yahan lagegi.</p></div><div class="gallery"><figure class="reveal"><img src="https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?auto=format&fit=crop&w=1200&q=80" alt="Representative pharmacy image" loading="lazy"><figcaption>Representative image</figcaption></figure><figure class="reveal"><img src="https://images.unsplash.com/photo-1550831107-1553da8c8464?auto=format&fit=crop&w=1200&q=80" alt="Representative pharmacy image" loading="lazy"><figcaption>Representative image</figcaption></figure><figure class="reveal"><img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80" alt="Representative pharmacy image" loading="lazy"><figcaption>Representative image</figcaption></figure></div></section><section id="compliance" class="wrap"><div class="fsda reveal"><div><span class="kicker">UP FSDA Compliance</span><h2>Licence &amp; pharmacist jaankari</h2><p>Uttar Pradesh FSDA ke nirdeshon ke anusaar, dukaan ki licence aur pharmacist jaankari is website par spasht roop se di jaayegi. Final details store dwara confirm hone par yahan update hongi.</p>
+      <div class="qr-note"><strong>Counter QR note:</strong> Dukaan ke counter par laga QR scan karke graahak seedha is page par licence, pharmacist aur weekly stock jaankari dekh sakenge.</div></div>
+      <dl class="fsda-list">
+      <div><dt>Drug Licence No.</dt><dd>[Licence number — store confirm karega]</dd></div>
+      <div><dt>Licence Holder</dt><dd>[Licence holder ka naam]</dd></div>
+      <div><dt>Registered Pharmacist</dt><dd>[Naam + registration number]</dd></div>
+      <div><dt>Weekly Medicine Stock</dt><dd>Har hafte update ki jaane wali stock list yahan prakashit hogi. Kisi khaas dawa ke liye WhatsApp par poochhein.</dd></div>
+      <div><dt>Store Address</dt><dd>Sector 63 Road, Noida, Uttar Pradesh 201309</dd></div></dl></div></section><section id="visit" class="wrap"><div class="visit reveal"><div><span class="kicker">Visit Us · दुकान पर आएँ</span><h2>Madhu Medical Store</h2><p class="addr">Sector 63 Road, Noida, Uttar Pradesh 201309</p>
+      <ul class="visit-list"><li><strong>Samay / Timings:</strong> Roz subah 8:00 AM – raat 10:00 PM (Monday–Sunday)</li>
+      <li><strong>Phone / WhatsApp:</strong> <a href="tel:+919711835641">+91 97118 35641</a></li>
+      <li><strong>Prescription:</strong> WhatsApp par photo bhejein, uplabdhta confirm karein</li></ul>
+      <div class="hero-cta"><a class="btn btn-primary" href="tel:+919711835641"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg> Call karein</a><a class="btn btn-wa" href="https://wa.me/919711835641" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg> WhatsApp</a><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=28.626971985822,77.400797268336" target="_blank" rel="noopener">Google Maps →</a></div></div>
+      <div class="map-card"><iframe title="Map — Madhu Medical Store" src="https://www.google.com/maps?q=28.626971985822,77.400797268336&output=embed" loading="lazy"></iframe><span>Map location — Sector 63 Road, Noida, Uttar Pradesh 201309</span></div></div></section></main>
+<footer><strong>Madhu Medical Store</strong><p>Sector 63 Road, Noida, Uttar Pradesh 201309</p><p>Roz subah 8:00 AM – raat 10:00 PM · <a href="tel:+919711835641">+91 97118 35641</a></p>
+<p style="margin-top:10px;font-size:14px">Prescription wali dawaaiyan sirf valid doctor prescription par hi di jaati hain. Kisi dawa ki uplabdhta ke liye WhatsApp par poochhein.</p>
+<p class="demo-line">Demo website by AlgorithmBox — for approval</p></footer>
+<a class="float-wa" href="https://wa.me/919711835641" target="_blank" rel="noopener" aria-label="WhatsApp karein"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg></a>
+<div class="mobile-bar"><a class="mb-call" href="tel:+919711835641"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg> Call Karein</a><a class="mb-wa" href="https://wa.me/919711835641" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg> WhatsApp</a></div>
+<script>
+function searchWa(e){e.preventDefault();var q=document.getElementById('q').value.trim();var msg=q?('Namaste Madhu Medical Store, mujhe "'+q+'" ke baare mein jaankari chahiye. Kya ye uplabdh hai?'):'Namaste Madhu Medical Store, mujhe dawa ke baare mein jaankari chahiye.';window.open('https://wa.me/919711835641?text='+encodeURIComponent(msg),'_blank');return false;}
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+</script></body></html>
